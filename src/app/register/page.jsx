@@ -17,7 +17,7 @@ function RegisterPage() {
 
     //console.log(name,email,password,confirmPassword)
     const { data: session } = useSession();
-    if (session) redirect('/welcome');
+    if (session) redirect('/WelcomePage');
 
     const handleSubmit = async (e) => {
         e.preventDefault();
